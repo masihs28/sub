@@ -1,0 +1,1 @@
+vless://8b2a1c7e-3c1a-4d8c-9a77-2f4b7d9e1234@proxy1.masihsoleymanzade.workers.dev:443?encryption=none&security=tls&type=ws&host=proxy1.masihsoleymanzade.workers.dev&path=%2F#Masih-Free
